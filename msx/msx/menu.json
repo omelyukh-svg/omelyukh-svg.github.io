@@ -1,0 +1,35 @@
+{
+  "headline": "МОИ КИНОТЕАТРЫ",
+  "menu": [
+    {
+      "icon": "movie",
+      "label": "МОИ КИНОТЕАТРЫ",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,4,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "ZONA",
+            "icon": "movie",
+            "action": "content:https://m.zona.ms/msx/start.json"
+          },
+          {
+            "title": "FILMIX",
+            "icon": "video-library",
+            "action": "content:https://filmix.tv/msx/start.json"
+          },
+          {
+            "title": "LIFT",
+            "icon": "tv",
+            "action": "content:https://t.llff.ws/msx/menu.json?v=msxhost1"
+          }
+        ]
+      }
+    }
+  ]
+}
