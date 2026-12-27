@@ -1,0 +1,7 @@
+
+{
+  "name": "Мои кинотеатры",
+  "version": "1.0.1",
+  "parameter": "menu:http://{SERVER}/msx/menu.json",
+  "welcome": "content"
+}
